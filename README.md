@@ -1,4 +1,36 @@
 <!-- profilescape:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/hero-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/hero-light.svg" alt="Khalil Fraj — Product Engineer · Java, Spring Boot, Angular" width="100%" />
+</picture>
+
+<p align="center">
+<a href="https://linkedin.com/in/khalilfraj">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-linkedin-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-linkedin-light.svg" alt="LinkedIn" />
+</picture>
+</a>
+<a href="mailto:khalil.fraj@esprit.tn">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-email-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-email-light.svg" alt="Email" />
+</picture>
+</a>
+<a href="https://khalilfraj.github.io">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-portfolio-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/social-portfolio-light.svg" alt="Portfolio" />
+</picture>
+</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stack-light.svg" alt="Tech stack: Java, Spring Boot, Spring Security, Angular, TypeScript, PostgreSQL, Docker, RabbitMQ, React, NestJS" width="100%" />
+</picture>
+
 <!-- profilescape:end -->
 
 > **Open to a 6-month PFE internship from February 2027** — back-end or full-stack, relocation to France or anywhere in Europe.
