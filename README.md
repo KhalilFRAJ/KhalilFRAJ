@@ -40,7 +40,7 @@
 
 ## ⭐ Featured: PortfolioHub
 
-**Project portfolio management platform — built alone during my internship at Arab Soft (2026).**
+**[Project portfolio management platform](https://github.com/KhalilFRAJ/PPM_Backend)** — built alone during my internship at Arab Soft (2026).
 I turned the client's functional specification into a complete product, from use cases and UML to a deployed API and Angular UI.
 
 - **9 user roles** with permissions enforced by Spring Security, JWT, BCrypt and `@PreAuthorize`
@@ -61,7 +61,7 @@ I turned the client's functional specification into a complete product, from use
 | **Clinic Manager** | Desktop app for a medical practice: patient records, appointments, prescriptions | Java · JavaFX · MySQL |
 | **E-Shop** | E-commerce app with the full purchase flow (sign-up, catalogue, cart, orders) | Django REST · React · MySQL |
 
-<sub>Internship and team project code is private or hosted on team accounts. Happy to walk through it in an interview.</sub>
+<sub>Some team and internship code is private or hosted on team accounts. Happy to walk through it in an interview.</sub>
 
 ## 💼 Experience
 
