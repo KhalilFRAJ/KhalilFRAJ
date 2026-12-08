@@ -1,0 +1,21 @@
+name: Profilescape
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: chethandvg/profilescape@6de24159e20a89dabf7b167088a02b444a5fe53f # v1
+        with:
+          cards: hero,socials,stack
+          theme: aurora
+          modes: dark,light
+          readme: README.md
+          config: .github/profilescape.json

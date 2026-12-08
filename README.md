@@ -1,16 +1,41 @@
-## Hi there 👋
+<!-- profilescape:start -->
+<!-- profilescape:end -->
 
-<!--
-**KhalilFRAJ/KhalilFRAJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Open to a 6-month PFE internship from February 2027** — back-end or full-stack, relocation to France or anywhere in Europe.
+> Final-year engineering student at ESPRIT, Tunis (CTI-accredited, EUR-ACE).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⭐ Featured: PortfolioHub
+
+**Project portfolio management platform — built alone during my internship at Arab Soft (2026).**
+I turned the client's functional specification into a complete product, from use cases and UML to a deployed API and Angular UI.
+
+- **9 user roles** with permissions enforced by Spring Security, JWT, BCrypt and `@PreAuthorize`
+- **Workflows:** guarded five-phase project lifecycle, change requests, deliverable statuses, notifications, real-time updates (Angular signals)
+- **Decision support:** KPI dashboards, probability × impact risk heatmap, RAG project-health scores, ML risk scoring with in-process ONNX inference in Java
+- **249 REST endpoints** over a 40-entity model: OpenAPI, validated DTOs, pagination, `ProblemDetail` errors
+- **Quality:** Clean Code audit (46 findings fixed), security hardening, 280-row demo dataset across 9 projects
+
+`Java 21` `Spring Boot 4` `Angular 19` `PostgreSQL` `PrimeNG` `ONNX Runtime`
+
+## 🧩 Other projects
+
+| Project | What I built | Stack |
+|---|---|---|
+| **Event Platform** | Subscription & payment microservice: Stripe PaymentIntents checkout, OpenFeign calls with fallbacks, RabbitMQ messaging | Spring Boot 3 · Spring Cloud · RabbitMQ · Stripe · Docker |
+| **[ByteBattle](https://github.com/Mahdi1-1/Esprit-PI-4TWIN7-25-26--ByteBattle)** | Real-time coding competition & hiring platform: I built the company workspace and hiring console, and worked on Docker sandboxes running code in 8 languages | NestJS · React · TypeScript · MongoDB · Socket.IO |
+| **MemoriaJournal** | Journaling app with semantic search: I built the Journal module and helped evaluate search quality (Precision@3, MRR, F1); 83 automated tests | Django · embeddings |
+| **Clinic Manager** | Desktop app for a medical practice: patient records, appointments, prescriptions | Java · JavaFX · MySQL |
+| **E-Shop** | E-commerce app with the full purchase flow (sign-up, catalogue, cart, orders) | Django REST · React · MySQL |
+
+<sub>Internship and team project code is private or hosted on team accounts. Happy to walk through it in an interview.</sub>
+
+## 💼 Experience
+
+- **Arab Soft**, Software Engineering Intern (2026): PortfolioHub, sole developer
+- **Medical practice, Nabeul**, Developer Intern (2025): JavaFX clinic app
+- **OEM-Engineering, Sfax**, Software Developer Intern (2024): e-commerce app, bachelor's final project
+- **L-mobile** (2023) · **AfterCode** (2022): web CRUD app, Flutter app, Figma and FlutterFlow prototypes
+
+🌍 Arabic (native) · French (B2) · English (B2) &nbsp;|&nbsp; 📍 Nabeul, Tunisia

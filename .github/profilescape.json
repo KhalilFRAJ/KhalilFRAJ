@@ -1,0 +1,37 @@
+{
+  "options": {
+    "hero": {
+      "name": "Khalil Fraj",
+      "role": "Product Engineer · Java, Spring Boot, Angular",
+      "tagline": [
+        "From written spec to working product.",
+        "Built a 249-endpoint PPM platform solo at Arab Soft."
+      ],
+      "chips": ["Java", "Spring Boot", "Angular", "PostgreSQL"],
+      "status": "open to a PFE internship · Feb 2027",
+      "codeLanguage": "java"
+    },
+    "stack": {
+      "icons": [
+        "openjdk:Java",
+        "springboot:Spring Boot",
+        "spring:Spring Security",
+        "angular",
+        "typescript",
+        "postgresql",
+        "docker",
+        "rabbitmq",
+        "react",
+        "nestjs"
+      ]
+    },
+    "socials": {
+      "auto": false,
+      "links": {
+        "linkedin": "https://linkedin.com/in/khalilfraj",
+        "email": "khalil.fraj@esprit.tn",
+        "custom": [{ "label": "Portfolio", "url": "https://khalilfraj.github.io" }]
+      }
+    }
+  }
+}
