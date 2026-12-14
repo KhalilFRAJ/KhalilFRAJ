@@ -28,17 +28,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-light.svg" alt="GitHub stats: 45 contributions in the last 12 months. Current streak: 0 days, Longest streak: 2 days, Commits: 23 past year, All-time: 62 since 2023, Best week: 16 in 7 days, On GitHub: 3 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-light.svg" alt="GitHub stats: 38 contributions in the last 12 months. Current streak: 0 days, Longest streak: 2 days, Commits: 16 past year, All-time: 62 since 2023, Best week: 17 in 7 days, On GitHub: 3 years." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/3d-light.svg" alt="3D contribution landscape: 45 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/3d-light.svg" alt="3D contribution landscape: 38 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Java 35.0%, JavaScript 28.5%, TypeScript 22.6%, CSS 11.5%, HTML 1.9%, Shell 0.5%, Other &lt;0.1%" width="100%" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/languages-light.svg" alt="Most used languages (by commits): JavaScript 43.8%, TypeScript 34.8%, CSS 17.7%, HTML 3.0%, Shell 0.7%, C &lt;0.1%, Other &lt;0.1%" width="100%" />
 </picture>
 
 <table>
