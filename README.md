@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-light.svg" alt="GitHub stats: 38 contributions in the last 12 months. Current streak: 0 days, Longest streak: 2 days, Commits: 16 past year, All-time: 62 since 2023, Best week: 17 in 7 days, On GitHub: 3 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/KhalilFRAJ/KhalilFRAJ/profilescape-output/stats-light.svg" alt="GitHub stats: 38 contributions in the last 12 months. Current streak: 0 days, Longest streak: 2 days, Commits: 16 past year, All-time: 62 since 2023, Best week: 21 in 7 days, On GitHub: 3 years." width="100%" />
 </picture>
 
 <picture>
